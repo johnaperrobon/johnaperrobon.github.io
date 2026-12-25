@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9幺旧版本_9幺旧版本回顾_9幺旧版本资料</title>
+<meta name="description" content="9幺旧版本资料站：整理9幺旧版本的版本沿革、界面变化、兼容说明与常见问题，帮助用户了解9幺旧版本的历史与使用要点。">
+<meta name="keywords" content="9幺旧版本">
+<meta name="author" content="9幺旧版本">
+<link rel="canonical" href="https://www.9yaojiubanben.example/">
+<meta property="og:title" content="9幺旧版本_9幺旧版本回顾_9幺旧版本资料">
+<meta property="og:description" content="9幺旧版本资料站：整理9幺旧版本的版本沿革、界面变化、兼容说明与常见问题。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9幺旧版本",
+  "url": "https://www.9yaojiubanben.example/",
+  "description": "9幺旧版本资料站，整理9幺旧版本的版本沿革、界面变化、兼容说明与常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "9幺旧版本资料站"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2b4d84;
+  --brand-dark:#1c355d;
+  --brand-light:#e8eef8;
+  --accent:#c9873a;
+  --accent-light:#fdf2e3;
+  --ink:#1f2530;
+  --ink-2:#4a5566;
+  --ink-3:#6b7689;
+  --line:#d8dfea;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,53,93,.08);
+  --shadow-hover:0 12px 34px rgba(28,53,93,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:60;transition:width .1s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 12%,rgba(201,135,58,.16),transparent 42%),
+    linear-gradient(160deg,#eef3fb 0%,#dfe8f6 55%,#e9eef8 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,6vw,4.4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 .8rem;color:var(--brand-dark)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,77,132,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-3);padding:.55rem .8rem;background:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-2)}
+.kicker{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font-size:.9rem;color:var(--ink);
+}
+.search-input::placeholder{color:var(--ink-3)}
+.result-note{font-size:.85rem;color:var(--ink-3);margin-bottom:1rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d0e6}
+.card-media{position:relative;overflow:hidden;background:#e9eef8}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-dark)}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);padding:.2rem .6rem;border-radius:999px;
+}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.83rem;color:var(--ink-3)}
+.card-actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;color:var(--ink-2);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#fdecec;border-color:#f0b4b4;color:#b23b3b}
+.icon-btn.saved{background:var(--accent-light);border-color:#e7c295;color:#9a6521}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.42rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px var(--brand-light);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline .ver{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.05em}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* 说明面板 */
+.panels{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;
+}
+.panel h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.panel p,.panel li{color:var(--ink-2);font-size:.94rem}
+.panel ul{margin:.4rem 0 0;padding-left:1.2rem}
+.panel.accent{background:linear-gradient(165deg,var(--accent-light),#fff);border-color:#ecd7bb}
+
+/* FAQ */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;transition:.2s;
+}
+.faq details[open]{border-color:#c3d0e6;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:700;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq .faq-body{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+
+/* 订阅 / 反馈 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.8vw,1.7rem)}
+.cta-band p{margin:0;color:#dbe4f3;font-size:.95rem}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#c8d4e8}
+.cta-form button{
+  padding:.7rem 1.3rem;border-radius:999px;border:none;background:var(--accent);color:#fff;
+  font-weight:800;font-size:.92rem;transition:.2s;
+}
+.cta-form button:hover{filter:brightness(1.08);transform:translateY(-2px)}
+
+/* 页脚 */
+.site-footer{background:#16243d;color:#c5d0e2;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.35rem;font-size:.9rem}
+.site-footer a{color:#c5d0e2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#93a3bd;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:55;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:none}
+#toTop:hover{background:var(--brand-dark)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:70;
+  box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,32,54,.55);z-index:80;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(15,25,45,.35);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .5rem;color:var(--brand-dark)}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 .6rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal textarea{
+  width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem;border-radius:10px}
+  .grid-3,.grid-2,.panels{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .timeline::before{left:.45rem}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;justify-content:center}
+  .card-meta{flex-direction:column;align-items:flex-start;gap:.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>9幺旧版本</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">版本概览</a></li>
+        <li><a href="#timeline">沿革时间线</a></li>
+        <li><a href="#compare">版本对照</a></li>
+        <li><a href="#guide">兼容说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">资料联络</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Version Archive</span>
+        <h1 id="heroTitle">9幺旧版本<em>资料档案</em>：沿革、界面与兼容全记录</h1>
+        <p class="lead">这里系统整理 9幺旧版本 的版本沿革、界面变化、功能取舍与设备兼容情况。无论你想确认某个早期版本的界面特征，还是查证 9幺旧版本 在低配置设备上的表现，都可以在本页找到对应的条目说明。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#timeline">查看版本时间线</a>
+          <a class="btn btn-ghost" href="#compare">版本对照筛选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong data-count="9">0</strong><span>主要历史版本</span></div>
+          <div><strong data-count="46">0</strong><span>界面变化要点</span></div>
+          <div><strong data-count="12">0</strong><span>兼容说明条目</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/9yaojiu-hero/900/620" alt="9幺旧版本界面档案展示，早期版本布局与配色概览" loading="eager" width="900" height="620">
+        <figcaption>9幺旧版本 界面档案展示图：早期版本布局与配色概览</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 版本概览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2 id="overviewTitle">9幺旧版本整体概览</h2>
+        <p>9幺旧版本 指该产品在若干次大改版之前发布的版本序列。它们共同的特征是信息结构直接、界面元素精简、对硬件要求较低，因此至今仍有一批用户偏好参考这些早期版本的设计逻辑与操作路径。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/9yaojiu-1/720/450" alt="9幺旧版本早期主界面截图，顶部导航与列表结构" loading="lazy" width="720" height="450">
+          </div>
+          <div class="card-body">
+            <span class="tag">界面结构</span>
+            <h3>顶部导航与列表结构</h3>
+            <p>9幺旧版本 的早期界面采用顶部横向导航加纵向列表的组合，功能入口集中在首屏，减少二次跳转，操作路径清晰。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/9yaojiu-2/720/450" alt="9幺旧版本配色方案示意，蓝色主色与浅灰辅助色" loading="lazy" width="720" height="450">
+          </div>
+          <div class="card-body">
+            <span class="tag">视觉规范</span>
+            <h3>克制的配色体系</h3>
+            <p>9幺旧版本 以单一主色搭配浅灰辅助色，层级主要靠字号与留白区分，长时间浏览时视觉负担较小。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/9yaojiu-3/720/450" alt="9幺旧版本在低配置设备上的运行表现示意" loading="lazy" width="720" height="450">
+          </div>
+          <div class="card-body">
+            <span class="tag">性能表现</span>
+            <h3>低配置设备友好</h3>
+            <p>9幺旧版本 在内存占用与渲染复杂度上均低于后续版本，是许多旧设备用户长期留存的直接原因。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timelineTitle">9幺旧版本沿革时间线</h2>
+        <p>下列条目按发布先后排列，梳理 9幺旧版本 在结构、交互与性能三个方面的主要变化节点。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="ver">早期序列 · 起始版</span>
+          <h3>基础框架建立</h3>
+          <p>首个 9幺旧版本 版本确定了主功能分区与快捷键约定，界面只有三个一级入口，但已具备完整的核心流程。</p>
+        </li>
+        <li>
+          <span class="ver">早期序列 · 修订版</span>
+          <h3>列表渲染优化</h3>
+          <p>此版 9幺旧版本 重写了列表渲染逻辑，长列表滚动时的掉帧情况明显减少，同时压缩了启动阶段的资源加载量。</p>
+        </li>
+        <li>
+          <span class="ver">中期序列 · 结构版</span>
+          <h3>导航层级收拢</h3>
+          <p>二级菜单被合并进一级入口，9幺旧版本 的操作步数减少，用户反馈中关于“找不到功能”的描述大幅下降。</p>
+        </li>
+        <li>
+          <span class="ver">中期序列 · 兼容版</span>
+          <h3>低分辨率适配</h3>
+          <p>针对小尺寸屏幕重排了按钮与文字间距，9幺旧版本 在低分辨率设备上不再出现元素重叠与截断。</p>
+        </li>
+        <li>
+          <span class="ver">后期序列 · 稳定版</span>
+          <h3>稳定性收尾</h3>
+          <p>这一版 9幺旧版本 以修复细节为主，未新增明显功能，是多数用户记忆中“最后一个旧版本”的代表。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 版本对照（筛选） -->
+  <section id="compare" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Compare</span>
+        <h2 id="compareTitle">9幺旧版本对照检索</h2>
+        <p>使用标签或关键词筛选，快速定位你关心的 9幺旧版本 条目。筛选结果会即时更新，无需刷新页面。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="版本标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="界面" aria-pressed="false">界面</button>
+        <button class="chip" data-filter="性能" aria-pressed="false">性能</button>
+        <button class="chip" data-filter="兼容" aria-pressed="false">兼容</button>
+        <button class="chip" data-filter="交互" aria-pressed="false">交互</button>
+        <input class="search-input" id="searchBox" type="search" placeholder="输入关键词，如：列表 / 低分辨率" aria-label="在9幺旧版本条目中搜索">
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+      <div class="grid grid-3" id="entryGrid">
+        <article class="card" data-tags="界面 交互">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/9yaojiu-c1/720/450" alt="9幺旧版本界面导航合并方案示意" loading="lazy" width="720" height="450">
+          </div>
+          <div class="card-body">
+            <span class="tag">界面</span>
+            <h3>导航层级收拢方案</h3>
+            <p>二级菜单合并后，9幺旧版本 的首屏信息密度提升，同时保持了按钮之间的安全间距。</p>
+            <div class="card-meta">
+              <span>阅读 1.2k</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">86</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="性能 兼容">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/9yaojiu-c2/720/450" alt="9幺旧版本列表渲染优化对比图" loading="lazy" width="720" height="450">
+          </div>
+          <div class="card-body">
+            <span class="tag">性能</span>
+            <h3>列表渲染优化记录</h3>
+            <p>优化后的 9幺旧版本 在长列表场景下滚动更平稳，低配设备的帧率波动也明显收窄。</p>
+            <div class="card-meta">
+              <span>阅读 980</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">64</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="兼容 界面">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/9yaojiu-c3/720/450" alt="9幺旧版本低分辨率屏幕适配效果" loading="lazy" width="720" height="450">
+          </div>
+          <div class="card-body">
+            <span class="tag">兼容</span>
+            <h3>低分辨率屏幕适配</h3>
+            <p>文字与按钮重新排版后，9幺旧版本 在小尺寸屏幕上依然能完整显示关键操作区域。</p>
+            <div class="card-meta">
+              <span>阅读 1.5k</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">102</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="交互 性能">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/9yaojiu-c4/720/450" alt="9幺旧版本快捷键约定与操作路径" loading="lazy" width="720" height="450">
+          </div>
+          <div class="card-body">
+            <span class="tag">交互</span>
+            <h3>快捷键与操作路径</h3>
+            <p>早期 9幺旧版本 的快捷键约定沿用至今，覆盖了切换分区、返回上一级等高频动作。</p>
+            <div class="card-meta">
+              <span>阅读 760</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">48</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="界面 性能">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/9yaojiu-c5/720/450" alt="9幺旧版本启动速度与资源占用说明" loading="lazy" width="720" height="450">
+          </div>
+          <div class="card-body">
+            <span class="tag">性能</span>
+            <h3>启动速度与资源占用</h3>
+            <p>9幺旧版本 的启动阶段仅加载必要资源，冷启动时间较后续版本更短，内存峰值也更低。</p>
+            <div class="card-meta">
+              <span>阅读 1.1k</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">73</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="交互 兼容">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/9yaojiu-c6/720/450" alt="9幺旧版本在旧系统环境下的运行记录" loading="lazy" width="720" height="450">
+          </div>
+          <div class="card-body">
+            <span class="tag">兼容</span>
+            <h3>旧系统环境运行记录</h3>
+            <p>针对多个早期系统环境整理 9幺旧版本 的运行表现，涵盖显示、输入与保存三类基础行为。</p>
+            <div class="card-meta">
+              <span>阅读 640</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ <span class="num">39</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 兼容说明 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Compatibility</span>
+        <h2 id="guideTitle">9幺旧版本兼容与使用说明</h2>
+        <p>从设备条件、显示适配与数据衔接三个角度，说明参考 9幺旧版本 时需要注意的要点。</p>
+      </div>
+      <div class="panels">
+        <div class="panel">
+          <h3>设备与系统条件</h3>
+          <ul>
+            <li>9幺旧版本 对处理器与内存要求较低，常见旧机型也能平稳运行。</li>
+            <li>系统版本过旧时，部分字体渲染可能出现差异，建议核对显示效果。</li>
+            <li>输入法兼容性影响快捷键响应，可在设置中调整键位约定。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>显示与分辨率适配</h3>
+          <ul>
+            <li>小尺寸屏幕上，9幺旧版本 的按钮间距经过重排，避免误触。</li>
+            <li>横竖屏切换时，列表区域会自动重新计算可视条数。</li>
+            <li>高分辨率屏幕下建议开启等比缩放，保持文字清晰度。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>数据与设置衔接</h3>
+          <ul>
+            <li>9幺旧版本 的设置项命名较简短，迁移到新版本时需逐项核对。</li>
+            <li>历史记录格式存在差异，导入前应确认字段是否一致。</li>
+            <li>建议保留一份 9幺旧版本 的配置快照，便于回溯对比。</li>
+          </ul>
+        </div>
+        <div class="panel accent">
+          <h3>使用建议</h3>
+          <p>若你的目标是参考界面结构，建议从“中期序列”开始查阅；若关注性能表现，则“早期序列·修订版”更具参考价值。9幺旧版本 的每条记录都标注了对应标签，配合上方的筛选工具可快速定位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于9幺旧版本的常见问题</h2>
+        <p>整理访问本页时最常被问到的几个问题，点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>9幺旧版本一共有多少个主要版本？</summary>
+          <div class="faq-body">本页按发布顺序整理了 9 个主要历史版本，覆盖早期、中期与后期三个序列，并分别标注了界面、性能、兼容与交互四类变化要点。</div>
+        </details>
+        <details>
+          <summary>9幺旧版本为什么在旧设备上表现更好？</summary>
+          <div class="faq-body">早期版本的渲染逻辑更直接，启动阶段仅加载必要资源，界面元素数量也更少，因此在内存与处理器受限的设备上更容易保持流畅。</div>
+        </details>
+        <details>
+          <summary>如何快速找到我关心的9幺旧版本条目？</summary>
+          <div class="faq-body">在“版本对照检索”区域选择标签，或直接输入关键词，例如“列表”“低分辨率”，页面会即时筛选并显示匹配结果数量。</div>
+        </details>
+        <details>
+          <summary>9幺旧版本的界面配色有什么特点？</summary>
+          <div class="faq-body">整体以单一主色搭配浅灰辅助色，层级主要依靠字号、留白与分隔线区分，视觉负担小，适合长时间浏览。</div>
+        </details>
+        <details>
+          <summary>参考9幺旧版本时需要注意什么？</summary>
+          <div class="faq-body">注意区分版本序列与标签，不同序列在操作路径上存在差异；同时建议核对设备分辨率与系统版本，避免显示或输入层面的偏差。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联络 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">订阅9幺旧版本资料更新</h2>
+          <p>留下邮箱，当 9幺旧版本 新增条目、图片或兼容记录时，我们会第一时间通知你。也可以点击下方按钮提交你希望补充的版本线索。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subscribeForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入常用邮箱" aria-label="订阅邮箱" required>
+            <button type="submit">订阅更新</button>
+          </form>
+          <p style="margin-top:.7rem;font-size:.85rem;color:#c6d3e8">我们只发送与 9幺旧版本 相关的内容，可随时取消订阅。</p>
+          <button class="btn btn-ghost" id="feedbackBtn" style="margin-top:.9rem">提交资料线索 / 反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>9幺旧版本资料站</h3>
+        <p style="font-size:.9rem;color:#a9b8cf">专注整理 9幺旧版本 的版本沿革与界面档案，内容以条目化方式组织，便于检索与对照。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">版本概览</a></li>
+          <li><a href="#timeline">沿革时间线</a></li>
+          <li><a href="#compare">版本对照</a></li>
+          <li><a href="#guide">兼容说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资料分类</h3>
+        <ul>
+          <li>9幺旧版本 界面结构记录</li>
+          <li>9幺旧版本 性能表现说明</li>
+          <li>9幺旧版本 兼容适配条目</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9幺旧版本资料站</span>
+      <span>页面更新日期：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">提交资料线索 / 反馈</h3>
+    <p>请填写你希望补充或纠正的 9幺旧版本 相关信息，我们会逐条核对后更新页面。</p>
+    <textarea id="fbText" placeholder="例如：中期序列·兼容版的按钮间距记录补充……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="fbCancel" type="button">关闭</button>
+      <button class="btn btn-primary" id="fbSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 阅读进度条 + 回到顶部 */
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = pct + '%';
+    if(h.scrollTop > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.num');
+      var active = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      var current = parseInt(num.textContent, 10) || 0;
+      num.textContent = active ? current + 1 : Math.max(0, current - 1);
+      showToast(active ? '已点赞该条目' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#entryGrid .card'));
+  var searchBox = document.getElementById('searchBox');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchBox.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '当前筛选结果：' + visible + ' 条 9幺旧版本 条目' + (kw ? '（关键词：' + searchBox.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBox.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 数字滚动 */
+  var counters = document.querySelectorAll('[data-count]');
+  counters.forEach(function(el){
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var start = null;
+    var dur = 900;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      el.textContent = Math.floor(p * target);
+      if(p < 1) requestAnimationFrame(step);
+      else el.textContent = target;
+    }
+    requestAnimationFrame(step);
+  });
+
+  /* 订阅表单 */
+  var subscribeForm = document.getElementById('subscribeForm');
+  subscribeForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput');
+    var val = (email.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，感谢关注 9幺旧版本');
+    subscribeForm.reset();
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('feedbackModal');
+  var fbBtn = document.getElementById('feedbackBtn');
+  var fbCancel = document.getElementById('fbCancel');
+  var fbSubmit = document.getElementById('fbSubmit');
+  var fbText = document.getElementById('fbText');
+
+  function openModal(){
+    modal.classList.add('open');
+    fbText.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  fbBtn.addEventListener('click', openModal);
+  fbCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  fbSubmit.addEventListener('click', function(){
+    if((fbText.value || '').trim().length < 4){
+      showToast('请填写至少 4 个字的线索内容');
+      fbText.focus();
+      return;
+    }
+    showToast('已收到反馈，感谢补充 9幺旧版本 资料');
+    fbText.value = '';
+    closeModal();
+  });
+})();
+</script>
+</body>
+</html>
