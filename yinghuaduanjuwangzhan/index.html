@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花短剧网站_樱花短剧在线全集观看_樱花短剧热门推荐</title>
+<meta name="description" content="樱花短剧网站官方首页：汇集都市情感、古装逆袭、甜宠治愈等樱花短剧在线全集，高清流畅播放，更新及时，随时随地免费追剧。">
+<meta name="keywords" content="樱花短剧网站,樱花短剧在线观看,樱花短剧全集,樱花短剧热门">
+<meta name="theme-color" content="#e0498b">
+<link rel="canonical" href="https://www.yinghua-duanju.example/">
+<style>
+:root{
+  --brand:#e0498b;
+  --brand-dark:#b8306c;
+  --brand-soft:#fce8f1;
+  --accent:#3c8dc4;
+  --ink:#241f27;
+  --ink-2:#4d4652;
+  --line:#e6dfe6;
+  --bg:#fbf7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(90,40,70,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ===== 顶部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(251,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50% 50% 50% 0;
+  background:var(--brand);transform:rotate(-45deg);display:inline-block;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;align-items:center}
+.nav a{
+  padding:.45rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  display:block;transition:.22s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .35rem .28rem .85rem;min-width:190px;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.9rem;width:100%;color:var(--ink);
+}
+.search-box input::placeholder{color:#a79fae}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;
+  padding:.28rem .85rem;font-size:.85rem;transition:.22s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border-radius:10px;padding:.4rem .7rem;
+  font-size:1.1rem;color:var(--brand-dark);
+}
+
+/* ===== 通用 ===== */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.section{padding:3.2rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{
+  font-size:1.55rem;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:.6rem;
+}
+.section-head h2::before{
+  content:"";width:.42rem;height:1.3rem;border-radius:4px;background:var(--brand);
+}
+.section-head p{color:var(--ink-2);font-size:.95rem;margin-top:.5rem}
+
+/* ===== Hero ===== */
+.hero{
+  background:linear-gradient(135deg,#fdeef5 0%,#f3f0fb 55%,#eaf4fb 100%);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:34vw;height:34vw;
+  background:radial-gradient(circle,rgba(224,73,139,.16),transparent 70%);border-radius:50%;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  padding:3.4rem 0 3rem;position:relative;z-index:2;
+}
+.hero-badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.82rem;padding:.28rem .8rem;border-radius:999px;
+  margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand-dark)}
+.hero p.lead{
+  margin-top:1rem;color:var(--ink-2);font-size:1.02rem;max-width:34em;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;transition:.24s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(224,73,139,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+.hero-visual{
+  display:grid;grid-template-columns:1fr 1fr;gap:.9rem;
+}
+.hero-visual figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;transition:.3s;
+}
+.hero-visual figure:nth-child(1){transform:translateY(0)}
+.hero-visual figure:nth-child(2){transform:translateY(1.2rem)}
+.hero-visual figure:hover{transform:translateY(-6px) scale(1.02)}
+.hero-visual figcaption{
+  padding:.55rem .75rem;font-size:.82rem;color:var(--ink-2);
+}
+.hero-visual img{aspect-ratio:3/4;object-fit:cover;width:100%}
+
+/* ===== 筛选标签 ===== */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  padding:.4rem 1rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.88rem;color:var(--ink-2);transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s;border:1px solid rgba(230,223,230,.7);
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(90,40,70,.16)}
+.card .thumb{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(184,48,108,.92);color:#fff;
+  font-size:.72rem;padding:.15rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;line-height:1.45}
+.card-body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:#8b8393}
+.card-actions{display:flex;align-items:center;gap:.55rem;padding:0 1rem 1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.34rem .8rem;font-size:.82rem;transition:.22s;
+}
+.icon-btn:hover{background:var(--brand);color:#fff}
+.icon-btn.liked{background:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent);color:#fff}
+
+/* ===== 资讯 / 文章 ===== */
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem}
+.feature{
+  background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+}
+.feature img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.feature .f-body{padding:1.3rem 1.4rem 1.5rem}
+.feature h3{font-size:1.28rem;margin-bottom:.6rem;line-height:1.45}
+.feature p{color:var(--ink-2);font-size:.94rem}
+.list-art{display:flex;flex-direction:column;gap:.9rem}
+.art{
+  background:#fff;border-radius:14px;padding:1rem 1.1rem;box-shadow:var(--shadow);
+  border-left:4px solid var(--brand-soft);transition:.25s;
+}
+.art:hover{border-left-color:var(--brand);transform:translateX(4px)}
+.art h3{font-size:1rem;margin-bottom:.3rem}
+.art p{font-size:.86rem;color:var(--ink-2)}
+.art time{font-size:.75rem;color:#968d9f}
+
+/* ===== 数据条 ===== */
+.metrics{
+  background:linear-gradient(120deg,#3c8dc4,#e0498b 130%);
+  color:#fff;border-radius:22px;padding:2.2rem 1.6rem;margin:0 auto;
+}
+.metrics-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.4rem;text-align:center;
+}
+.metrics-grid b{display:block;font-size:1.85rem;letter-spacing:.5px}
+.metrics-grid span{font-size:.88rem;opacity:.92}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border-radius:14px;margin-bottom:.75rem;box-shadow:var(--shadow);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1.1rem}
+
+/* ===== 评论区 ===== */
+.comments{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem}
+.comment{display:flex;gap:.85rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none}
+.avatar{
+  width:2.4rem;height:2.4rem;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;
+}
+.comment h4{font-size:.92rem}
+.comment p{font-size:.88rem;color:var(--ink-2)}
+.comment .c-meta{font-size:.75rem;color:#968d9f;margin-top:.2rem}
+
+/* ===== 页脚 ===== */
+.site-footer{
+  background:#241f27;color:#d8d2dd;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#c7bfd0;font-size:.88rem;display:block;padding:.18rem 0;transition:.2s}
+.site-footer a:hover{color:#ffb3d4}
+.site-footer p{font-size:.86rem;color:#a79fae;line-height:1.9}
+.copyright{
+  border-top:1px solid #3a3340;margin-top:1.8rem;padding-top:1rem;
+  text-align:center;font-size:.8rem;color:#8b8393;
+}
+
+/* ===== Toast / 回到顶部 ===== */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.5rem);
+  background:rgba(36,31,39,.94);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 22px rgba(224,73,139,.4);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+  font-size:1.1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding-top:2.6rem}
+  .news-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto}
+  .search-box{order:3;width:100%;min-width:0}
+  .nav{
+    order:4;width:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .nav.open{max-height:24rem}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.1rem;padding:.5rem 0}
+  .nav a{padding:.6rem .8rem}
+  .section{padding:2.4rem 0}
+  .hero-visual{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.2rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .metrics{padding:1.7rem 1.1rem;border-radius:18px}
+}
+@media (max-width:420px){
+  .hero-visual{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>樱花短剧网站</a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+
+    <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+      <input type="search" id="searchInput" placeholder="搜索剧名或题材…" aria-label="搜索樱花短剧">
+      <button type="submit">搜索</button>
+    </form>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#dramas">热门剧集</a></li>
+        <li><a href="#news">剧讯</a></li>
+        <li><a href="#data">数据看板</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">观众评论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">每日 10:00 更新 · 高清流畅</span>
+        <h1>樱花短剧网站，<em>追短剧的轻量入口</em></h1>
+        <p class="lead">
+          樱花短剧网站专注精品竖屏短剧的在线聚合与推荐，覆盖都市情感、古装逆袭、甜宠治愈、悬疑反转等题材。
+          每一集都可直接在线观看，无需注册即可试看，支持剧集收藏与进度记录，让碎片时间也能过足戏瘾。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dramas">查看热门剧集</a>
+          <a class="btn btn-ghost" href="#faq">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>860+</b><span>在库短剧</span></div>
+          <div><b>1.2亿</b><span>累计播放</span></div>
+          <div><b>24 小时</b><span>追更提醒</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=600&q=70" alt="樱花短剧网站推荐的都市情感短剧画面" loading="lazy">
+          <figcaption>都市情感 · 暖色调</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=70" alt="樱花短剧网站古装逆袭题材短剧幕布" loading="lazy">
+          <figcaption>古装逆袭 · 华丽质感</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门剧集 -->
+  <section class="section" id="dramas">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>热门剧集推荐</h2>
+        <p>樱花短剧网站编辑组每周更新剧单，按题材筛选你感兴趣的类型，点击卡片下方按钮可点赞或收藏。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="题材筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="都市">都市情感</button>
+        <button class="chip" data-filter="古装">古装逆袭</button>
+        <button class="chip" data-filter="甜宠">甜宠治愈</button>
+        <button class="chip" data-filter="悬疑">悬疑反转</button>
+      </div>
+
+      <div class="grid" id="dramaGrid">
+
+        <article class="card" data-cat="都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=640&q=70" alt="樱花短剧网站都市情感短剧《晚风吹过霓虹》剧照" loading="lazy">
+            <span class="tag">都市情感</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风吹过霓虹</h3>
+            <p>职场新人重回都市，用三个月时间完成一场关于选择与成长的逆袭，全集 68 集已完结。</p>
+            <div class="card-meta"><span>更新至 68 集</span><span>·</span><span>播放 3,240 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-label="点赞">♡ <span class="like-count">1284</span></button>
+            <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=640&q=70" alt="樱花短剧网站古装逆袭短剧《青瓷令》人物形象" loading="lazy">
+            <span class="tag">古装逆袭</span>
+          </div>
+          <div class="card-body">
+            <h3>青瓷令</h3>
+            <p>小宫女凭一支青瓷笔破局宫廷，权谋与情感双线推进，每集结尾都有新反转。</p>
+            <div class="card-meta"><span>更新至 52 集</span><span>·</span><span>播放 2,860 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-label="点赞">♡ <span class="like-count">964</span></button>
+            <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="甜宠">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=640&q=70" alt="樱花短剧网站甜宠治愈短剧《糖果店长不打烊》温馨场景" loading="lazy">
+            <span class="tag">甜宠治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>糖果店长不打烊</h3>
+            <p>深夜营业的糖果店，遇见一位总在凌晨光临的陌生人，轻甜日常故事，适合下班后放松。</p>
+            <div class="card-meta"><span>更新至 45 集</span><span>·</span><span>播放 1,970 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-label="点赞">♡ <span class="like-count">742</span></button>
+            <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=640&q=70" alt="樱花短剧网站悬疑反转短剧《第七个访客》紧张氛围画面" loading="lazy">
+            <span class="tag">悬疑反转</span>
+          </div>
+          <div class="card-body">
+            <h3>第七个访客</h3>
+            <p>一栋老楼里连续出现六位访客，第七位却从未登记，真相藏在每一集的细微线索中。</p>
+            <div class="card-meta"><span>更新至 38 集</span><span>·</span><span>播放 2,310 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-label="点赞">♡ <span class="like-count">1108</span></button>
+            <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="樱花短剧网站都市情感短剧《合租者的第八封信》桌面场景" loading="lazy">
+            <span class="tag">都市情感</span>
+          </div>
+          <div class="card-body">
+            <h3>合租者的第八封信</h3>
+            <p>三室一厅的合租生活，七位前任室友留下的信件，串起一段被时间掩埋的城市故事。</p>
+            <div class="card-meta"><span>更新至 60 集</span><span>·</span><span>播放 1,650 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-label="点赞">♡ <span class="like-count">586</span></button>
+            <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=640&q=70" alt="樱花短剧网站古装逆袭短剧《春灯渡》古典庭院画面" loading="lazy">
+            <span class="tag">古装逆袭</span>
+          </div>
+          <div class="card-body">
+            <h3>春灯渡</h3>
+            <p>渡口灯匠之女接下家族重任，在一次次灯会中化解危机，也看清了身边人的真心。</p>
+            <div class="card-meta"><span>更新至 44 集</span><span>·</span><span>播放 1,420 万</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-label="点赞">♡ <span class="like-count">603</span></button>
+            <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧讯 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>樱花短剧网站剧讯</h2>
+        <p>关于新剧上线、追更活动与观看技巧的即时动态，帮助你更快找到合适的下一部。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="樱花短剧网站新剧上线发布会现场氛围" loading="lazy">
+          <div class="f-body">
+            <h3>十二月新剧集中上线，四部短剧同步开追</h3>
+            <p>
+              年末档期，樱花短剧网站一次上线四部短剧：两部都市情感剧主打职场与成长，一部古装逆袭剧采用全新竖屏调色方案，
+              还有一部悬疑短剧以每集三分钟的高密度叙事吸引观众。所有剧集均支持选集播放，并保留上次观看位置，
+              打开站内首页即可在“继续观看”区域接着追更。
+            </p>
+          </div>
+        </article>
+
+        <div class="list-art">
+          <article class="art">
+            <time datetime="2026-12-22">2026-12-22</time>
+            <h3>竖屏观看体验优化，切换剧集更顺畅</h3>
+            <p>樱花短剧网站完成播放器升级，竖屏模式下选集面板重新排布，单手即可完成跳集操作。</p>
+          </article>
+          <article class="art">
+            <time datetime="2026-12-18">2026-12-18</time>
+            <h3>题材分类细化，悬疑剧单独立入口</h3>
+            <p>根据观众搜索习惯，站内新增悬疑反转分类，并在搜索框加入题材联想提示。</p>
+          </article>
+          <article class="art">
+            <time datetime="2026-12-11">2026-12-11</time>
+            <h3>追更提醒上线：剧集更新不再错过</h3>
+            <p>收藏任意剧集后，更新当日的站内提示会自动推送，让追更节奏更轻松。</p>
+          </article>
+          <article class="art">
+            <time datetime="2026-12-05">2026-12-05</time>
+            <h3>剧集简介统一重写，内容更易读</h3>
+            <p>编辑组为在库短剧重写简介与看点说明，每部剧的情节脉络、亮点与适合人群一目了然。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据看板 -->
+  <section class="section" id="data">
+    <div class="wrap">
+      <div class="metrics">
+        <div class="metrics-grid">
+          <div><b>860+</b><span>在库短剧数量</span></div>
+          <div><b>96%</b><span>播放成功率</span></div>
+          <div><b>4.8 分</b><span>站内剧集平均口碑</span></div>
+          <div><b>12.6 万</b><span>本月新增收藏</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>关于樱花短剧网站的观看、收藏与更新规则，这里汇总了观众最常问到的问题。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在樱花短剧网站观看需要注册吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>无需注册即可在线观看全部试看内容；注册后可以同步收藏列表与观看进度，方便在不同设备之间继续追更。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">剧集多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>站内更新节奏为每日 10:00 与 20:00 两个时段，热门连载剧一般每天更新 1 至 2 集，完结剧会一次性补齐全部剧集。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的短剧在哪里查看？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>点击剧集卡片上的“收藏”按钮后，按钮会变为已收藏状态，你可以在个人中心的收藏夹中按题材与更新时间排序查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上播放卡顿怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议切换至稳定的无线网络，或在播放页选择较低的清晰度档位；樱花短剧网站会自动根据网络状况匹配播放码率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何找到同类型的短剧？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>使用页面顶部的搜索框输入剧名关键词，或点击热门剧集区的题材标签，系统会即时筛选出匹配的剧集列表。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众评论 -->
+  <section class="section" id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>观众评论</h2>
+        <p>来自樱花短剧网站观众的追剧感受，点下方按钮可复制本页链接分享给朋友。</p>
+      </div>
+
+      <div class="comments">
+        <div class="comment">
+          <span class="avatar">雨</span>
+          <div>
+            <h4>雨落青瓷</h4>
+            <p>《青瓷令》的节奏真的舒服，每集三分钟就把一个小反转交代清楚，通勤路上刚好追两集。</p>
+            <div class="c-meta">3 小时前</div>
+          </div>
+        </div>
+        <div class="comment">
+          <span class="avatar">橙</span>
+          <div>
+            <h4>橘子汽水</h4>
+            <p>在樱花短剧网站看甜宠剧很放松，选集面板操作顺手，收藏之后更新还有提醒，省心。</p>
+            <div class="c-meta">昨天</div>
+          </div>
+        </div>
+        <div class="comment">
+          <span class="avatar">岚</span>
+          <div>
+            <h4>山间岚风</h4>
+            <p>悬疑分类做得不错，《第七个访客》看到一半回头翻前面的细节，确实埋了不少线索。</p>
+            <div class="c-meta">2 天前</div>
+          </div>
+        </div>
+        <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+          <a class="btn btn-primary" href="#dramas">回到剧集列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>樱花短剧网站</h4>
+      <p>
+        樱花短剧网站是一个以短剧在线观看与题材推荐为核心的内容站点，
+        持续收录都市情感、古装逆袭、甜宠治愈与悬疑反转等类型作品，
+        致力于为观众提供清晰、流畅、易检索的追剧体验。
+      </p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <a href="#top">首页</a>
+      <a href="#dramas">热门剧集</a>
+      <a href="#news">剧讯</a>
+      <a href="#data">数据看板</a>
+    </div>
+    <div>
+      <h4>帮助中心</h4>
+      <a href="#faq">常见问题</a>
+      <a href="#community">观众评论</a>
+      <a href="#dramas">题材筛选</a>
+      <a href="#top">搜索短剧</a>
+    </div>
+    <div>
+      <h4>关注与分享</h4>
+      <a href="#community">复制分享链接</a>
+      <a href="#news">更新节奏说明</a>
+      <a href="#faq">观看建议</a>
+      <a href="#top">返回顶部</a>
+    </div>
+  </div>
+  <div class="copyright">© 2026 樱花短剧网站 · 内容仅供观看参考，剧集信息以站内页面为准</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "樱花短剧网站",
+  "url": "https://www.yinghua-duanju.example/",
+  "description": "樱花短剧网站官方首页：汇集都市情感、古装逆袭、甜宠治愈等樱花短剧在线全集，高清流畅播放，更新及时。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yinghua-duanju.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "樱花短剧网站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 题材筛选 ---------- */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#dramaGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      showToast('已筛选「' + chip.textContent + '」共 ' + visible + ' 部');
+    });
+  });
+
+  /* ---------- 搜索过滤 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !kw || text.indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    if(kw){
+      showToast(visible ? '找到 ' + visible + ' 部相关短剧' : '暂未找到，试试“都市”“悬疑”等题材词');
+    }
+  }
+  searchInput.addEventListener('input', doSearch);
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch();
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 320){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 卡片键盘无障碍 ---------- */
+  document.querySelectorAll('.card').forEach(function(card){
+    card.setAttribute('tabindex','0');
+  });
+})();
+</script>
+</body>
+</html>
